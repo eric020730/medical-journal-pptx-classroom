@@ -39,7 +39,7 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - name: Install, build both styles, upgrade, and uninstall
         run: python tools/check_clean_install.py --profile ${{ matrix.profile }} --report .skill-work/install-report.json
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: integrated-install-${{ matrix.os }}-${{ matrix.profile }}
           path: .skill-work/install-report.json
@@ -113,7 +113,7 @@ jobs:
           Expand-Archive -LiteralPath $zip -DestinationPath .skill-work/archive-check
           Set-Location .skill-work/archive-check/medical-journal-pptx-classroom
           ./setup-codex.ps1
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: runner.os == 'Linux'
         with:
           name: medical-journal-pptx-classroom
@@ -121,7 +121,7 @@ jobs:
             dist/*.zip
             dist/*.sha256
           if-no-files-found: error
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: setup-result-${{ matrix.os }}
