@@ -40,13 +40,21 @@ Every element is a slide object with a `type` discriminator. Supported types:
 - `references`
 - `thanks`
 
-All slide objects accept an optional `notes` string that becomes the speaker
-notes. Use `\n` for line breaks inside notes.
+All slide objects accept a `notes` string that becomes the speaker notes; it
+is required for every slide in full mode. Use `\n` for line breaks inside notes.
+Prefer English medical keywords within natural Traditional Chinese sentences
+that can be read aloud directly, with short speaking chunks and clear
+connections. Continue using the established English term or abbreviation after
+introducing it; add a brief Chinese gloss only when needed. Bullets, emojis, and
+panel headers are navigation aids; the spoken text must remain coherent without
+reading those markers. Read `notes_style.md` before writing or revising notes
+and complete its page-by-page spoken-cadence review before delivery.
 
 **Language rule (applies to every slide type below):** `title`, `items`,
 `body`, `caption`, `subtitle`, `authors`, `citation`, `footer_label` are
-English only. `notes` are Traditional Chinese with bolded English medical
-terms. Never mix Chinese into slide-visible fields.
+English only. `notes` use English medical keywords connected by natural
+Traditional Chinese, with important terms selectively bolded. Never mix Chinese
+into slide-visible fields.
 
 **Title source rule:** For content, figure, and table slides, `title` should
 come from the paper's native heading/subheading hierarchy whenever possible.

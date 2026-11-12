@@ -1,6 +1,6 @@
 ---
 name: medical-journal-to-pptx-integrated
-description: Create comprehensive 40-55-slide teaching PowerPoints from an authorized medical-journal PDF, with English slides, Traditional Chinese speaker notes, verified figures and tables, and standard or nice styling.
+description: Create comprehensive 40-55-slide teaching PowerPoints from an authorized medical-journal PDF, with English slides, directly speakable Traditional Chinese scripts prioritizing English medical keywords, verified figures and tables, and standard or nice styling.
 ---
 
 # Medical Journal to PowerPoint: Integrated Edition
@@ -101,18 +101,17 @@ language rules, and final QA.
    as output or guess a label boundary. For a verified absent source letter use
    `panel-crop --label <A> --label-placement absent`; missing or tampered
    evidence never authorizes a label.
-5. Write a fresh specification with English-visible content and substantive,
-   scan-friendly Traditional Chinese notes on every slide. Use
-   [the deck schema](references/deck_spec_schema.md) and
-   [speaker-note conventions](references/notes_style.md) when needed. Preserve
-   paper-native headings, source metadata, and an explicit record of omissions.
-   Notes must be strings containing varied, page-specific Traditional Chinese;
-   repeated characters, short phrase loops, Simplified-only forms, or normalized
-   boilerplate or ≥97%-similar note templates reused across more than two slides
-   do not satisfy the requirement;
-   normalization ignores punctuation, case, and page/slide/teaching-ordinal variation
-   while preserving clinical numeric values.
-   Content notes place a takeaway marker in the latter half.
+5. Use [the deck schema](references/deck_spec_schema.md) for English-visible
+   slides and read [the notes guide](references/notes_style.md) before drafting.
+   Write directly speakable Traditional Chinese notes on every slide, with
+   English medical keywords and natural spoken transitions. Read each slide's
+   notes in order at speaking cadence, revise awkward wording, and record the
+   actual review in `oral-review.json`. Automatic QA checks form and coverage.
+   Preserve paper headings, source metadata, and a record of omissions.
+   Use substantive, page-specific note strings. Avoid repeated glyphs, phrase
+   padding, Simplified-only forms, and normalized boilerplate or ≥97%-similar
+   templates reused on more than two slides. Normalization preserves clinical
+   numbers. Put content-note takeaways in the latter half.
 6. Run `scripts/run.py qa-spec <spec.json> --mode full --style <style>` and
    fix every reported failure. Build with
    `scripts/run.py build <spec.json> --out <output.pptx> --mode full --style

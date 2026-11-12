@@ -1,252 +1,131 @@
-# Speaker Notes Style Guide
+# Speaker Notes: English Medical Keywords with Natural Chinese Narration
 
-This is the most important reference. The notes make this deck useful for
-teaching — without them, you've just made a pretty pptx. Copy these patterns
-closely.
+The default deliverable is a script the presenter can read aloud directly in a
+Taiwanese medical-teaching or journal-club setting: **English medical keywords
+connected by natural Traditional Chinese narration**. Apply this default across
+Journal Reading topics unless the user requests a different language style.
+Preserve clinical accuracy while making each sentence easy to say and understand
+on first hearing.
 
-## Core rules
+## Medical terminology and Chinese/English transitions
 
-1. **Language**: Traditional Chinese (繁體中文). Technical terms stay English,
-   wrapped in `**bold**`, with a Chinese gloss in parentheses on first use.
-2. **Opening**: Every note block places a lead emoji in its opening scan block
-   (the first 96 characters) to telegraph the slide's purpose (📊 for data,
-   📌 for key definition, ⚠️ for caution,
-   🎯 for core concept, 🔑 for takeaway, 📋 for checklist, 💡 for insight,
-   🙏 for thanks, 📧 for contact, 📖 for references).
-3. **Structure**: Use visible bullets (`•`), sub-emojis (✅❌→), and short
-   lines. Never write flowing paragraphs — the presenter must scan in 2
-   seconds.
-4. **Closing**: End content slides with a takeaway line led by ✅ 💡 or ⚠️.
-5. **Figure/Table slides**: Open with `【圖片說明 — <label>】` and describe
-   each labeled sub-image in turn, then close with 💡 clinical meaning.
-6. **Page specificity**: Never reuse the same normalized note on more than two
-   slides. Short repeated phrases, glyph padding, non-string note values, and
-   Simplified-Chinese-only forms fail QA.
+- Prefer the specialty's established English terms for diseases, imaging
+  findings, relevant anatomy, techniques/sequences, and clinical or statistical
+  concepts. Match the terms on the English slides. For chest CT, examples include
+  `GGO`, `reticulation`, `traction bronchiectasis`, `honeycombing`,
+  `centrilobular nodules`, and `subpleural sparing`; choose the current article's
+  terms rather than imposing this vocabulary on every specialty.
+- Introduce an unfamiliar abbreviation with its full English term at the first
+  meaningful use. Add a short Chinese explanation once when the audience needs
+  it, then continue with the same English term or established abbreviation.
+  Familiar clinical English can be used directly. Do not revert to Chinese names
+  by default or repeatedly read both languages as a glossary.
+- Keep the sentence structure, explanatory verbs, causal links, qualifications,
+  and transitions naturally Chinese. English terminology should make the talk
+  sound like a physician explaining the paper, not create fragmented English
+  phrases or English word order inside Chinese. Ordinary phrases such as
+  「這篇的優點」「不過」「接著比較」 need no forced English replacement.
+- Emphasize important English terms in **bold** when first introduced, with
+  selective later emphasis where useful. Professional tone comes from precise
+  terminology and clear reasoning; do not add unsupported terminology or findings
+  merely to increase the amount of English.
 
-## Example 1 — Title slide
+## Voice and sentence construction
 
-```
-各位好，今天我要為大家介紹的是這篇 **medical journal article**（醫學期刊論文）。
+- Use natural Taiwanese Traditional Chinese with the professional tone of a
+  physician explaining the article to colleagues or trainees. Avoid both literal
+  English syntax and forced casualness.
+- Write complete sentences. Give each sentence one main idea; split it when a
+  second qualification, comparison, or calculation makes it hard to say.
+- Name the subject and comparison clearly. Replace vague references such as
+  「這個方向」「這種層次」 with the actual disease, finding, group, or denominator.
+- Prefer concrete Chinese verbs and familiar connecting language. Keep key
+  clinical/statistical terms in English, explaining an unfamiliar concept briefly
+  before relying on shorthand.
+- Connect observations to their meaning with ordinary language such as
+  「因為」「所以」「不過」「接著看」 when needed. Vary openings and endings; do not
+  add a stock transition to every page.
+- Explain the reason behind a result or caution. Do not merely translate or
+  recite the English slide body.
+- Preserve numbers, denominators, uncertainty, and limits. Distinguish article
+  findings, cited literature, educational synthesis, and hypothetical examples
+  in speakable language. Do not add medical claims to make a sentence smoother.
 
-📌 這篇文章的核心主題是 **<main clinical topic>**（主要臨床主題）。
+## Scannable formatting without fragmented speech
 
-🎯 研究目的：評估 **<intervention / imaging feature / model / guideline>**（研究介入、影像特徵、模型或指引）對臨床決策的影響。
+1. Use a short speaking paragraph or a bullet-separated chunk for each thought.
+   Both should contain complete connected sentences. Scanning must not come at
+   the cost of spoken continuity; there is no two-second rule.
+2. Put a lead emoji in the first 96 characters as a navigation cue, not spoken
+   text. Content slides end with a natural takeaway led by ✅, 💡, or ⚠ in
+   the latter half of the note. Fit its wording to the individual page.
+3. Figure/table notes open with a bracketed source header, for example
+   「【圖片說明 — Figure 4】📌」。 Describe every visible labeled panel in order
+   using 「【A 圖】」「【B 圖】」 or the actual visible labels. After the marker,
+   write sentences the presenter can say while pointing to that panel.
+4. For tables, identify the comparison, explain the few values that matter, and
+   state their implication. Do not read every cell or recite the entire title.
+5. Keep each page specific. Repeated generic introductions, identical endings,
+   copied note templates, or phrase padding do not satisfy the requirement.
 
-🔬 核心發現：作者提出的主要結果可改變診斷、分層、治療或追蹤策略。
+## Separate speaking content from production records
 
-➡️ 首先，讓我們看這篇文章想解決的臨床問題...
-```
+Keep crop coordinates, original/replacement label handling, source hashes,
+recomposition geometry, build/QA status, and similar bookkeeping in run
+manifests or QA reports. Do not fill narration with how the presentation was
+produced. Genuine clinical evidence limits and the identification of a
+hypothetical teaching case still belong in the talk. Keep source locators in
+separate reference metadata when they do not need to be read aloud.
 
-**Why it works**: greets the audience, states topic, purpose, and headline
-finding, then transitions into the deck.
+## Examples of the intended change
 
-## Example 2 — Outline slide
+| Before | Preferred speaking style |
+| --- | --- |
+| 軸位電腦斷層可見雙側磨玻璃陰影和片狀實變。 | Axial CT 可見 bilateral GGO 和 patchy consolidation。接著看它們的 distribution。 |
+| 先看主要型態和分布，再與先前影像比較。 | 先看 dominant pattern 和 distribution，再和 prior CT 比較。 |
+| 較 thick-walled 的 cystic spaces。 | 這些 cystic spaces 的 wall 比較厚，還要一起看它們的排列和周圍變化。 |
+| 這篇的 strength，是有很多 CT 和 pathology correlation。 | 這篇的優點，是提供很多 radiologic-pathologic correlation，讓我們理解影像背後的原因。 |
+| 先看主要終點、效果大小與信賴區間。 | 先看 primary endpoint，再比較 effect size 和 confidence interval，最後討論臨床意義。 |
+| 各病因的確認強度可能不同。 | 不同疾病用來確診的方法並不完全一樣。有些有病理結果，有些則是綜合病歷和追蹤影像來判斷。 |
 
-```
-📋 本次簡報共分為九大部分：
+These examples illustrate register and Chinese/English transitions, not universal
+phrase replacements or article facts. Apply the same style to other specialties
+using their own vocabulary. Use the current article's actual diagnostic methods
+and findings; do not copy example findings into an unrelated deck.
 
-1️⃣ **Background**（背景介紹）— 臨床問題與既有知識缺口
+A figure note can remain easy to scan and directly speakable:
 
-2️⃣ **Methods**（研究方法）— 研究設計、族群與評估方式
+```text
+【圖片說明 — Figure N】📌 我們先看左邊的影像。
 
-3️⃣ **Results**（研究結果）— 主要結果與臨床意義
+【A 圖】……。這裡要注意的是……。
 
-4️⃣ **Costal PN**（肋骨肋膜附著結節）
+【B 圖】接著看另一個切面。……，所以……。
 
-...
-```
-
-Notes are brief — the slide already shows the list; notes reinforce each
-item's purpose.
-
-## Example 3 — Context / background content slide
-
-```
-📊 這張投影片說明 **clinical problem**（臨床問題）的重要性。
-
-• 這個問題會影響診斷、預後、治療選擇或資源分配
-
-⚠️ 目前挑戰：
-• 既有方法仍有不確定性、變異性或實作困難
-• 臨床上需要更可靠的判讀或決策依據
-
-✅ 本文切入點：
-• 作者評估新的影像特徵、模型、分類、介入或指引
-
-💡 這說明為什麼這篇文章值得做成 journal club 簡報
-```
-
-## Example 4 — Historical timeline slide
-
-```
-📜 這張投影片整理本主題的關鍵研究脈絡：
-
-📅 <Year 1> — **Study / guideline name**（研究或指引名稱）
-   建立最早的核心概念或分類
-
-📅 <Year 2> — **Larger validation study**（大型驗證研究）
-   驗證臨床效益或診斷效能
-
-📅 <Year 3> — **Recent update**（近期更新）
-   修正標準、納入新技術，或改變臨床建議
-
-✅ 本篇文章是在這些證據基礎上，回答下一個臨床問題
-```
-
-Each 📅 entry: year — **StudyAcronym**（full name，中文gloss），一行結論.
-
-## Example 5 — Definition / concept slide
-
-```
-🎯 這是本篇最核心的定義：
-
-📌 **Key term**（關鍵術語）：
-請用文章中的原始定義說明，不要自行改寫成另一套標準
-
-適用範圍：
-
-🔹 納入條件
-🔹 排除條件
-🔹 判讀標準
-🔹 臨床使用情境
-
-💡 本篇關鍵是把這個術語轉成可操作的臨床判斷
+💡 把兩張圖放在一起看，這個病例最值得記住的是……。
 ```
 
-## Example 6 — Evidence / cited-study slide
+## Mandatory page-by-page oral review
 
-```
-📊 **Firstauthor et al**（Year）研究：
-
-👥 研究族群：<sample size and population>
-📈 研究設計：<retrospective / prospective / trial / review>
-🔍 主要評估：<imaging feature / test / intervention / outcome>
-⏱️ 追蹤或資料期間：<duration if available>
-
-📋 關鍵定義：
-用文章原文的標準描述，不自行新增條件
-
-📊 結果：
-• <primary result>
-• <secondary result>
-
-✅ 這個研究支持本文後續的核心論點
-```
-
-Pattern for cited studies: author+year header → cohort size → key definition
-→ results → clinical significance marker.
-
-## Example 7 — Table slide (figure slide for a data table)
-
-```
-【圖片說明 — Table 2：研究結果或文獻證據匯總表】
-
-此表位於文章的結果或討論章節，匯總了關鍵研究數據。
-
-📊 表格重點：
-
-【第一列 / 第一組】
-• 族群：<population>
-• 樣本數：<n>
-• 主要結果：<result>
-
-【第二列 / 第二組】
-• 族群：<population>
-• 樣本數：<n>
-• 主要結果：<result>
-
-...
-
-📌 核心數據：
-請挑出最能支持結論的數字，不要逐格照念
-
-⚠️ 若表格有 subgroup 或限制，必須提醒聽眾解讀邊界。
-```
-
-## Example 8 — Figure slide with labeled sub-images
-
-```
-【圖片說明 — Figure N：代表性研究影像或圖表範例】
-
-此圖位於文章的相關章節，展示本文最重要的影像、圖表或模型輸出。
-
-📌 各 panel 重點：
-
-【A: <label>（中文）】說明 A panel 的關鍵所見
-
-【B: <label>（中文）】說明 B panel 的關鍵所見
-
-【C: <label>（中文）】說明 C panel 的關鍵所見
-
-【D: <label>（中文）】說明 D panel 的關鍵所見
-
-💡 臨床要點：用 1-2 句說明這張圖如何改變判讀或管理。
-```
-
-Always describe every labeled panel (A, B, C, D, E, F or 1, 2, 3…). Use
-bracket notation 【X: Name（中文）】 for consistency.
-
-## Example 9 — Takeaways slide
-
-```
-🔑 四大核心要點：
-
-1️⃣ **Clinical problem**（臨床問題）
-   • 本文處理的是一個會影響臨床決策的問題
-
-2️⃣ **Method**（研究方法）
-   • 研究設計與資料來源決定證據強度
-
-3️⃣ **Main result**（主要結果）
-   • 最重要的數字或圖表支持作者的核心結論
-
-4️⃣ **Clinical implication**（臨床意義）
-   • 說明應如何影響診斷、追蹤、治療、工作流程或 AI 開發
-```
-
-## Example 10 — Recommendations by audience
-
-```
-📋 對不同對象的建議：
-
-👨‍⚕️ 對臨床專業人員：
-✅ 報告中清楚描述本文定義的關鍵研究發現
-✅ 說明不確定性與建議下一步
-
-💻 對 AI 開發者：
-✅ 將本文可操作的標籤、終點與錯誤類型轉成模型監測項目
-✅ 注意資料偏差、外部驗證與臨床可解釋性
-
-👨‍⚕️ 對臨床醫師：
-✅ 根據本文證據調整後續檢查、治療或追蹤策略
-```
-
-## Example 11 — Thank-you slide
-
-```
-🙏 謝謝大家的聆聽！
-
-❓ 有任何問題歡迎提出
-
-📧 通訊作者：
-**Corresponding Author Name**
-Institution
-email@example.com
-
-📖 原文出處：
-**Journal Name** Year; volume(issue):pages
-**DOI**: <doi>
-```
-
-## What to avoid
-
-- **Don't use simplified Chinese** (简体) — the reference deck is traditional.
-- **Don't over-translate**. Keep `OR`, `95% CI`, `HR`, `p-value`, `sensitivity`,
-  `specificity` in English. These are read as English by clinicians.
-- **Don't write paragraphs**. Break every thought into a bulleted line.
-- **Don't forget emojis**. They're not decoration — they're scanning landmarks
-  for a presenter reading the notes during a talk.
-- **Don't duplicate slide body text verbatim** into the notes. The notes add
-  the *why* and the *what to say*, not the bullets already on the slide.
-- **Don't hallucinate numbers**. If a statistic isn't in the paper, leave it
-  out. It's better to have a sparser note than a wrong one.
+- Read every note in slide order at a speaking cadence, including title,
+  outline, dividers, figures, tables, references, and closing. A careful silent
+  review is acceptable; identify it accurately. Do not claim audible/TTS review
+  unless performed.
+- Check whether a presenter can say each sentence without restructuring it,
+  whether a listener can identify its subject and point immediately, and whether
+  transitions make sense across neighboring slides. Revise awkward phrases.
+- Check that key medical terms remain in English consistently, abbreviations
+  are introduced where needed, and switches between Chinese and English are easy
+  to say. Remove repeated bilingual glosses and repair unnatural mixed-language
+  modifiers while retaining natural Chinese explanatory sentences.
+- Recheck medical meaning, values, denominators, and caution strength after
+  simplifying. Keep limitations and avoid implying an unestablished diagnosis.
+- Check every visible panel description against its figure and preserve all
+  required labels. Do not invent a finding, measurement, panel, or clinical case.
+- Save the actual result as `oral-review.json` in the run directory: canonical
+  spec SHA-256, reviewer, actual review method, every reviewed page number,
+  concrete revised examples, and unresolved issues. Substantive changes require
+  another read-through of affected text in context.
+- Automatic QA checks presence, Traditional Chinese, repetition, markers, and
+  panel coverage. It does not certify terminology choice or Chinese/English
+  speaking fluency. Do not deliver while awkward narration remains unresolved.

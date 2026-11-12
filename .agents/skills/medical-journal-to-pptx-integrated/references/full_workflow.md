@@ -55,12 +55,16 @@ source figure or table in the run manifest.
 Use the article's own heading and subheading wording where practical. Keep
 English slide bodies concise and organized into labeled blocks, supporting
 details, interpretation, and actionable takeaways. Speaker notes explain the
-reasoning, evidence, limitations, and interpretation in Traditional Chinese;
-introduce important English medical terms as `**Term**（中文翻譯）`.
+reasoning, evidence, limitations, and interpretation with English medical
+keywords connected by natural spoken Traditional Chinese. Prefer the current
+specialty's established English terms and abbreviations throughout. Introduce
+unfamiliar abbreviations and add a brief Chinese explanation when needed, then
+continue with the English term or abbreviation without repeating a bilingual
+glossary. See `notes_style.md` for terminology and speaking examples.
 
-Read [slide structure](slide_structure.md), [deck schema](deck_spec_schema.md),
-or [speaker-note style](notes_style.md) only when that specific guidance is
-needed.
+Read [speaker-note style](notes_style.md) before writing or revising notes.
+Read [slide structure](slide_structure.md) and [deck schema](deck_spec_schema.md)
+when their specific guidance is needed.
 
 ## Extract and inspect every source asset
 
@@ -364,6 +368,26 @@ Short repeated-phrase padding, Simplified-Chinese-only forms, or the same
 normalized note reused on more than two slides are blocking failures. Content
 notes place a ✅, 💡, or ⚠ takeaway marker in the latter half rather than using
 one decorative marker only at the beginning.
+
+The default note uses English medical keywords with natural Chinese connections,
+ready to read directly in a Taiwanese medical-teaching setting. Use complete
+conversational sentences with one main idea each, explicit subjects or referents,
+and natural causal or contrastive
+connections. Short paragraphs and bullet-separated speaking chunks are both
+valid. Scan-friendly formatting must not force fragments, abstract noun
+stacks, literal translations, or repeated rigid openings/closings. Keep clinical
+caveats and article-versus-teaching distinctions, but put crop, label-preservation,
+source-hash, and other production bookkeeping in run artifacts.
+
+Before building, read every note in presentation order in a spoken cadence and
+revise phrases that require backtracking or are hard to say, including awkward
+Chinese/English transitions and inconsistent terms or abbreviations. This can be a
+careful silent spoken-cadence review; record the actual method and do not claim
+audio/TTS review unless performed. Save `oral-review.json` with the canonical
+spec SHA-256, reviewer, method, all reviewed page numbers, resolved examples,
+and any remaining issues. Review substantive note edits again. Automatic QA
+checks language/form, coverage, and reuse; it cannot certify spoken fluency.
+Do not deliver while awkward narration remains unresolved.
 
 Audit the finished assets before building:
 
